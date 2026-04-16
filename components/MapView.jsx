@@ -92,6 +92,21 @@ export default function MapView({
                 <p className="popup-en">{place.name_en}</p>
                 <p className="popup-desc">{place.description}</p>
                 <p className="popup-addr">{place.full_address}</p>
+                {place.google_maps_url && (
+                  <a
+                    className="popup-maps-link"
+                    href={place.google_maps_url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      e.preventDefault();
+                      window.open(place.google_maps_url, "_blank");
+                    }}
+                  >
+                    Google Maps
+                  </a>
+                )}
                 <div className="popup-tags">
                   {place.tags.map((t) => (
                     <span

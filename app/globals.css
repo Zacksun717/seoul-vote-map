@@ -279,7 +279,19 @@ body {
 .popup-addr {
   font-size: 11px;
   color: #999;
+  margin-bottom: 4px;
+}
+
+.popup-maps-link {
+  display: inline-block;
+  font-size: 11px;
+  color: #1a73e8;
+  text-decoration: none;
   margin-bottom: 8px;
+}
+
+.popup-maps-link:hover {
+  text-decoration: underline;
 }
 
 .popup-tags {

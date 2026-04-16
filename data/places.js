@@ -36,6 +36,8 @@ export const places = [
     longitude: 126.977,
     tags: ["attraction"],
     description: "首尔最具代表性的朝鲜王宫，可体验守门将换岗仪式。",
+    google_maps_url:
+      "https://www.google.com/maps/search/?api=1&query=Gyeongbokgung+Palace+Seoul",
   },
   {
     id: 2,
@@ -47,6 +49,8 @@ export const places = [
     longitude: 126.991,
     tags: ["attraction"],
     description: "世界文化遗产，以秘苑后花园闻名，保存最完好的朝鲜王宫。",
+    google_maps_url:
+      "https://www.google.com/maps/search/?api=1&query=Changdeokgung+Palace+Seoul",
   },
   {
     id: 3,
@@ -58,6 +62,8 @@ export const places = [
     longitude: 126.9836,
     tags: ["attraction"],
     description: "传统韩屋聚落，适合散步拍照，感受古韵与现代交融。",
+    google_maps_url:
+      "https://www.google.com/maps/search/?api=1&query=Bukchon+Hanok+Village+Seoul",
   },
   {
     id: 4,
@@ -69,6 +75,8 @@ export const places = [
     longitude: 126.9844,
     tags: ["shopping", "attraction"],
     description: "传统文化街区，茶馆、画廊和手工艺品店林立，适合选购纪念品。",
+    google_maps_url:
+      "https://www.google.com/maps/search/?api=1&query=Insadong+Seoul",
   },
   {
     id: 5,
@@ -80,6 +88,8 @@ export const places = [
     longitude: 126.9782,
     tags: ["attraction"],
     description: "市中心修复的城市溪流步道，白天夜晚皆适合悠闲散步。",
+    google_maps_url:
+      "https://www.google.com/maps/search/?api=1&query=Cheonggyecheon+Stream+Seoul",
   },
   {
     id: 6,
@@ -91,6 +101,8 @@ export const places = [
     longitude: 126.984,
     tags: ["shopping", "food"],
     description: "首尔最热闹的购物区，美妆店和街头小吃高度集中。",
+    google_maps_url:
+      "https://www.google.com/maps/search/?api=1&query=Myeongdong+Seoul",
   },
   {
     id: 7,
@@ -102,6 +114,8 @@ export const places = [
     longitude: 126.9883,
     tags: ["attraction"],
     description: "首尔地标性观景塔，可俯瞰城市全景与璀璨夜景。",
+    google_maps_url:
+      "https://www.google.com/maps/search/?api=1&query=N+Seoul+Tower",
   },
   {
     id: 8,
@@ -113,6 +127,8 @@ export const places = [
     longitude: 126.9774,
     tags: ["shopping", "food"],
     description: "拥有600年历史的韩国最大传统市场，商品种类极其丰富。",
+    google_maps_url:
+      "https://www.google.com/maps/search/?api=1&query=Namdaemun+Market+Seoul",
   },
   {
     id: 9,
@@ -124,6 +140,8 @@ export const places = [
     longitude: 126.999,
     tags: ["food", "attraction"],
     description: "首尔最知名的传统美食市场，绿豆煎饼和麻药紫菜饭卷必尝。",
+    google_maps_url:
+      "https://www.google.com/maps/search/?api=1&query=Gwangjang+Market+Seoul",
   },
   {
     id: 10,
@@ -135,6 +153,8 @@ export const places = [
     longitude: 126.9233,
     tags: ["nightlife", "food", "shopping"],
     description: "年轻潮流聚集地，街头表演、咖啡馆和夜店云集。",
+    google_maps_url:
+      "https://www.google.com/maps/search/?api=1&query=Hongdae+Seoul",
   },
   {
     id: 11,
@@ -146,6 +166,8 @@ export const places = [
     longitude: 127.0275,
     tags: ["shopping", "food"],
     description: "首尔现代商业核心区，高端购物与都市氛围并存。",
+    google_maps_url:
+      "https://www.google.com/maps/search/?api=1&query=Gangnam+Station+Seoul",
   },
   {
     id: 12,
@@ -157,6 +179,8 @@ export const places = [
     longitude: 127.0094,
     tags: ["attraction", "shopping"],
     description: "扎哈·哈迪德设计的未来感地标建筑，常有展览与时尚活动。",
+    google_maps_url:
+      "https://www.google.com/maps/search/?api=1&query=Dongdaemun+Design+Plaza+Seoul",
   },
   {
     id: 13,
@@ -168,6 +192,8 @@ export const places = [
     longitude: 127.1028,
     tags: ["attraction"],
     description: "韩国最高建筑，Seoul Sky观景台可360度俯瞰首尔全景。",
+    google_maps_url:
+      "https://www.google.com/maps/search/?api=1&query=Lotte+World+Tower+Seoul",
   },
   {
     id: 14,
@@ -179,6 +205,8 @@ export const places = [
     longitude: 127.098,
     tags: ["attraction"],
     description: "大型室内外主题乐园，适合各年龄段游客畅玩一整天。",
+    google_maps_url:
+      "https://www.google.com/maps/search/?api=1&query=Lotte+World+Adventure+Seoul",
   },
   {
     id: 15,
@@ -190,6 +218,8 @@ export const places = [
     longitude: 126.9803,
     tags: ["attraction"],
     description: "韩国规模最大的综合博物馆，系统展示韩国历史与文化。",
+    google_maps_url:
+      "https://www.google.com/maps/search/?api=1&query=National+Museum+of+Korea+Seoul",
   },
   {
     id: 16,
@@ -201,6 +231,8 @@ export const places = [
     longitude: 126.977,
     tags: ["attraction"],
     description: "全面展示韩国战争与军事历史的大型纪念馆，馆藏丰富。",
+    google_maps_url:
+      "https://www.google.com/maps/search/?api=1&query=War+Memorial+of+Korea+Seoul",
   },
   {
     id: 17,
@@ -212,6 +244,8 @@ export const places = [
     longitude: 126.994,
     tags: ["nightlife", "food"],
     description: "国际化美食与夜生活街区，多元文化氛围浓厚。",
+    google_maps_url:
+      "https://www.google.com/maps/search/?api=1&query=Itaewon+Seoul",
   },
   {
     id: 18,
@@ -223,6 +257,8 @@ export const places = [
     longitude: 126.933,
     tags: ["attraction"],
     description: "汉江边最受欢迎的休闲公园，适合野餐、骑行和赏江景。",
+    google_maps_url:
+      "https://www.google.com/maps/search/?api=1&query=Yeouido+Hangang+Park+Seoul",
   },
   {
     id: 19,
@@ -234,5 +270,7 @@ export const places = [
     longitude: 126.7401,
     tags: ["attraction"],
     description: "首尔出发DMZ一日游的主要起点，感受半岛分裂历史。",
+    google_maps_url:
+      "https://www.google.com/maps/search/?api=1&query=Imjingak+Paju",
   },
 ];
